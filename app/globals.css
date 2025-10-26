@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ Simple fade-up animation */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeUp {
+  animation: fadeUp 1.5s ease-out forwards;
+}
+
+/* ✅ Clean gradient background */
+.bg-gradient-radial {
+  background: radial-gradient(circle at center, #1e3a8a, #000000 75%);
+}
+
+/* ✅ Page style */
+body {
+  margin: 0;
+  background: #000;
+  color: #ededed;
+  font-family: 'Poppins', sans-serif;
+}
